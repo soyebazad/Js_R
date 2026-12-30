@@ -38,3 +38,5 @@ function toCelcius(f) {
 console.log(toCelcius(32)); //0
 console.log(toCelcius(212)); //100
 
+//fat arrow, arrow function
+const functionName = () => {};

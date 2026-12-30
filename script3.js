@@ -32,3 +32,9 @@ console.log(`Area of the Circle of area0 is ${area0} Meter`); //literal string, 
 // console.log("Area of the Circle is ", area2);
 // console.log("Area of the Circle is ", area5);
 
+function toCelcius(f) {
+  return ((f - 32) * 5) / 9;
+}
+console.log(toCelcius(32)); //0
+console.log(toCelcius(212)); //100
+

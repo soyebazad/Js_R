@@ -16,3 +16,19 @@ console.log(add(4, 9)); //13
 console.log(add(4, 12)); //16
 console.log(add(4, 26)); //30
 
+//pi * r * r or 3.1416
+function areaOfCircle(r) {
+  return 3.1416 * r * r;
+}
+let area0 = areaOfCircle(5);
+let area3 = areaOfCircle(7);
+let area2 = areaOfCircle(9);
+let area5 = areaOfCircle(10);
+
+console.log("Area of the Circle of area0 is", area0, "Meter");
+
+console.log(`Area of the Circle of area0 is ${area0} Meter`); //literal string, backtik
+// console.log("Area of the Circle is ", area3);
+// console.log("Area of the Circle is ", area2);
+// console.log("Area of the Circle is ", area5);
+
